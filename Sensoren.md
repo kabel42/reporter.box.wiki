@@ -10,7 +10,7 @@
 |- MQ4    |0x51| Gas Methane |+| |
 |AM2315   |0x5C| Temp/RH     |+| [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
 |AD7999   |0x29?| ADC?       | | |
-|ISL29125 |0x44?| Colour?    | | |
+|ISL29125 |0x44?| Colour?    | | [datasheet](http://www.intersil.com/content/dam/Intersil/documents/isl2/isl29125.pdf) |
 |ADS1100  |0x48?| ADC?       | | |
 |         |     | Bodenfeuchte | | |
 |         |     | Piezo | | |
