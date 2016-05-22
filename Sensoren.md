@@ -12,3 +12,5 @@
 |AD7999   |0x29?| ADC?       | | |
 |ISL29125 |0x44?| Colour?    | | |
 |ADS1100  |0x48?| ADC?       | | |
+|         |     | Bodenfeuchte | | |
+|         |     | Piezo | | |
