@@ -8,7 +8,7 @@
 |ADC121C  |0x50 - 0x60| ADC  | [P.25](http://www.ti.com/lit/ds/symlink/adc121c021.pdf) |
 |- MQ131  |0x50| Gas Ozone   | |
 |- MQ4    |0x51| Gas Methane | |
-|AM2315   |    | Temp/Humidity | [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
+|AM2315   |0x5C| Temp/Humidity | [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
 |AD7999   |0x29?| ADC?       | |
 |ISL29125 |0x44?| Colour?    | |
 |ADS1100  |0x48?| ADC?       | |
