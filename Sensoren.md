@@ -2,14 +2,14 @@
 
 |ID      |Name     |Addr|Type|Test| Ref |
 |--------|---------|----|----|----|-----|
-|MOVE11  |VCNL4010 |0x13| Brigthness  |+| |
+|MOVE.1  |VCNL4010 |0x13| Brigthness  |+| |
 |        |I²C-IO   |0x20| IO/Relais   | | |
-|TEMP12  |HTU20D   |0x40|Temp/Humidity|+| |
+|TEMP.2  |HTU20D   |0x40|Temp/Humidity|+| |
 |        |ADC121C  |0x50 - 0x60| ADC  |+| [P.25](http://www.ti.com/lit/ds/symlink/adc121c021.pdf) |
-|OZON21  |- MQ131  |0x50| Gas Ozone   |+| |
-|METHAN22|- MQ4    |0x51| Gas Methane |+| |
-|AIR23   |- MQ135  |0x52| Gas NH3     | | |
-|TEMP13  |AM2315   |0x5C| Temp/RH     |+| [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
+|OZON.1  |- MQ131  |0x50| Gas Ozone   |+| |
+|METHAN.1|- MQ4    |0x51| Gas Methane |+| |
+|AIR.2   |- MQ135  |0x52| Gas NH3     | | |
+|TEMP.1  |AM2315   |0x5C| Temp/RH     |+| [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
 |        |AD7999   |0x29?| ADC?       | | |
 |COLOR31 |ISL29125 |0x44| Colour    | + | [datasheet](http://www.intersil.com/content/dam/Intersil/documents/isl2/isl29125.pdf) [driver](https://github.com/sparkfun/SparkFun_ISL29125_Breakout_Arduino_Library) |
 |        |ADS1100  |0x48?| ADC?       | | |
