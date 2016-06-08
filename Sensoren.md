@@ -6,8 +6,8 @@
 |        |I²C-IO   |0x20| IO/Relais   | | |
 |TEMP.2  |HTU20D   |0x40|Temp/Humidity|+| |
 |        |ADC121C  |0x50 - 0x60| ADC  |+| [P.25](http://www.ti.com/lit/ds/symlink/adc121c021.pdf) |
-|OZON.1  |- MQ131  |0x50| Gas Ozone   |+| |
-|METHAN.1|- MQ4    |0x51| Gas Methane |+| |
+|OZONE.1  |- MQ131  |0x50| Gas Ozone   |+| |
+|METHANE.1|- MQ4    |0x51| Gas Methane |+| |
 |AIR.2   |- MQ135  |0x52| Gas NH3     | | |
 |TEMP.1  |AM2315   |0x5C| Temp/RH     |+| [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
 |        |AD7999   |0x29?| ADC?       | | |
