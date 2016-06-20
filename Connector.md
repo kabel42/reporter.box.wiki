@@ -1,8 +1,8 @@
-#Sensor Conncetor
+#Sensor Konnektor
 
 |  Farbe  | Funktion |
 |---------|----------|
-| Braun   |VIN(VCC)  |
+| Braun   |VCC(+5V)  |
 | Schwarz |GND       |
-| Blau    |DO/SDA    |
-| Weiß    |D1/SCL    |
+| Blau    |SDA(D0)   |
+| Weiß    |SCL(D1)   |
