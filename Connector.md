@@ -2,10 +2,7 @@
 
 |  Farbe  | Funktion |
 |---------|----------|
-| Schwarz |GND       |
-| Blau    |DO        |
 | Braun   |VIN(VCC)  |
-| Weiß    |D1        |
-
-
-Vcc, GND, SDA(D0), SCL(D1)
+| Schwarz |GND       |
+| Blau    |DO/SDA    |
+| Weiß    |D1/SCL    |
