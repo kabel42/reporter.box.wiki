@@ -7,4 +7,4 @@
 | Braun   |          |
 | Weiß    |          |
 
-Vcc, GND, SDA, SCL
+Vcc, GND, SDA(D0), SCL(D1)
