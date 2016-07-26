@@ -15,3 +15,4 @@
 |        |ADS1100  |0x48?| ADC?       | | |
 |        |         |     | Bodenfeuchte | | |
 |        |         |     | Piezo | | |
+|Sound   |Sound Det|0x08 | Sound | | |
