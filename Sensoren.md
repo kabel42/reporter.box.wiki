@@ -4,9 +4,9 @@
 |--------|---------|----|------------|---|---|
 |Sound   |Sound Det|0x08| Sound      |   |   |
 |MOVE.1  |VCNL4010 |0x13| Brigthness | + |   |
-|        |SOIL     |0x19|Bodenfeuchte|   | default I²C 0x20 [web](https://www.tindie.com/products/miceuz/i2c-soil-moisture-sensor/)|
 |        |I²C-IO   |0x20| IO/Relais  |   |   |
 |        |AD7999   |0x29?| ADC?      |   |   |
+|        |SOIL     |0x30|Bodenfeuchte|   | default I²C 0x20 [web](https://www.tindie.com/products/miceuz/i2c-soil-moisture-sensor/)|
 |TEMP.2  |HTU20D   |0x40|Temp/Humidity|+ |   |
 |        |ADS1100  |0x48?| ADC?      |   |   |
 |        |ADC121C  |0x50 - 0x60| ADC | + | [P.25](http://www.ti.com/lit/ds/symlink/adc121c021.pdf) |
