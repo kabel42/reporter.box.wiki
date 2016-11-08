@@ -1,8 +1,8 @@
 #Sensor Konnektor
 
-|  Farbe  | Funktion |
-|---------|----------|
-| Braun   |VCC(+5V)  |
-| Schwarz |GND       |
-| Blau    |SDA(D0)   |
-| Weiß    |SCL(D1)   |
+|  Farbe  | Funktion |CEE-Farbe |
+|---------|----------|-----------
+| Braun   |VCC(+5V)  | rot      |
+| Schwarz |GND       | braun    |
+| Blau    |SDA(D0)   | orange   |
+| Weiß    |SCL(D1)   | gelb     |
