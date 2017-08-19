@@ -18,4 +18,4 @@
 |        |         |     | Piezo | | |
 
 ! **Important Reminder:** The Sensors are connected to different reports via a Particle integration.
-! **Adress conversion** You'll find the converted address for storyboard in Particle console.
+! **Adress conversion** You'll find the converted address for storyboard in Particle console or in Terminal by curl https://api.particle.io/v1/devices/events?access_token=040e5b693fe6803ec0e20d0e5901962a9ae1516c
