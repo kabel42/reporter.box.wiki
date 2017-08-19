@@ -1,4 +1,5 @@
 #Sensoren
+<blink>At the bottom are important reminders.</blink>
 
 |ID      |Name     |Addr|    Type    |Test| Ref |
 |--------|---------|----|------------|---|---|
