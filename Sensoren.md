@@ -16,3 +16,6 @@
 |AIR.2   |- MQ135  |0x52| Gas NH3    |   |   |
 |TEMP.1  |AM2315   |0x5C| Temp/RH    | + | [Adafruit Repo](https://github.com/adafruit/Adafruit_AM2315) |
 |        |         |     | Piezo | | |
+
+! **Important Reminder:** The Sensors are connected to different reports via a Particle integration.
+! **Adress conversion** You'll find the converted address for storyboard in Particle console.
